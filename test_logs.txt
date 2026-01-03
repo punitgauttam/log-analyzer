@@ -1,0 +1,19 @@
+2024-01-15 10:23:45 ERROR [database.py:42] Connection timeout to MySQL server at 192.168.1.100:3306
+2024-01-15 10:23:46 ERROR [orm.py:128] Failed to execute query: SELECT * FROM users WHERE id=123
+2024-01-15 10:23:47 WARNING [cache.py:87] Redis connection lost, falling back to database queries
+2024-01-15 10:23:48 CRITICAL [app.py:156] Database pool exhausted - max connections (100) reached
+2024-01-15 10:23:49 INFO [app.py:157] Attempting to restart database service
+2024-01-15 10:23:50 ERROR [auth.py:203] Authentication failure: Invalid token signature
+2024-01-15 10:23:51 ERROR [auth.py:204] Authentication failure: Token expired for user admin@example.com
+2024-01-15 10:24:01 ERROR [memory.py:445] Out of memory error: Cannot allocate 512MB buffer for processing
+2024-01-15 10:24:02 CRITICAL [service.py:89] Service crashed due to memory exhaustion
+2024-01-15 10:24:03 INFO [service.py:90] Core dump written to /var/log/crash.dump
+2024-01-15 10:24:04 ERROR [network.py:156] Network unreachable: Cannot reach external API at api.example.com
+2024-01-15 10:24:05 WARNING [retry.py:67] Retry attempt 1/3 failed for API call to payment gateway
+2024-01-15 10:24:06 WARNING [retry.py:68] Retry attempt 2/3 failed for API call to payment gateway
+2024-01-15 10:24:07 ERROR [retry.py:69] All retry attempts exhausted, circuit breaker opened
+2024-01-15 10:24:08 ERROR [file.py:234] I/O error: Disk space full on /data partition (99% used)
+2024-01-15 10:24:09 WARNING [performance.py:512] Query execution time exceeded threshold: 5234ms (limit: 1000ms)
+2024-01-15 10:24:10 ERROR [service.py:445] Service dependency unavailable: Message queue not responding
+2024-01-15 10:24:11 CRITICAL [app.py:999] System entering failover mode
+2024-01-15 10:24:12 INFO [app.py:1000] Failover initiated at 10:24:12 UTC
